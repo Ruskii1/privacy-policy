@@ -1,0 +1,2 @@
+# privacy-policy
+the policies
